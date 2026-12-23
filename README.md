@@ -8,7 +8,7 @@ al menos dos veces más.
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
 > castellano quepa y se vea bien. Si te gusta el juego, apoya a los autores originales.
 
-**Versión actual: v0.1** (sobre Pokémon: Evolved para Verde Hoja v1.1).
+**Versión actual: v0.2** (sobre Pokémon: Evolved para Verde Hoja v1.1).
 
 ## Cómo jugar
 
@@ -16,7 +16,7 @@ al menos dos veces más.
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
 3. Aplica el parche **directamente sobre el LeafGreen** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `C2D34FDC`.
+4. La ROM resultante debe dar CRC32 `3114FB72`.
 
 ## Qué está traducido
 
